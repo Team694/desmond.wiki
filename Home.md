@@ -4,6 +4,6 @@ Operator Pad Controls
 
 ## SE Meme Archive
 * [2014: DESmond](https://github.com/Team694/desmond/wiki/SE-Vocabulary)
-* [2013: DESiree](https://github.com/prog694/desiree/wiki/SE-Vocabulary)
-* [2012: JoeBot](https://github.com/prog694/joebot/wiki/SE-Vocabulary)
-* [2011: DESdroid](https://github.com/prog694/frc/wiki/694-Programming-Vocabulary)
+* [2013: DESiree](https://github.com/Team694/desiree/wiki/SE-Vocabulary)
+* [2012: JoeBot](https://github.com/Team694/joebot/wiki/SE-Vocabulary)
+* [2011: DESdroid](https://github.com/Team694/frc/wiki/694-Programming-Vocabulary)
